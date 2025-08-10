@@ -1,0 +1,16 @@
+[
+    {
+        "timestamp": "2025-08-10 09:31:03",
+        "cpu_usage": 0.0,
+        "ram_usage": 4.4,
+        "disk_usage": 0.2,
+        "boot_time": "2025-08-10 08:57:43"
+    },
+    {
+        "timestamp": "2025-08-10 09:31:55",
+        "cpu_usage": 0.0,
+        "ram_usage": 4.5,
+        "disk_usage": 0.2,
+        "boot_time": "2025-08-10 08:57:43"
+    }
+]
